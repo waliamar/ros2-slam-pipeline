@@ -1,0 +1,12 @@
+wall_follower:
+  ros__parameters:
+    linear_speed: 0.2
+    angular_speed: 0.5
+    desired_distance_from_wall: 0.5
+    obstacle_threshold: 0.3
+    front_angle_range_deg: 30.0
+    left_wall_angle_min_deg: 45.0
+    left_wall_angle_max_deg: 90.0
+    kp_angular: 0.8
+    ki_angular: 0.0
+    kd_angular: 0.1
